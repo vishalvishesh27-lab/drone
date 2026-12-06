@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <defs>
+    <pattern id="cadGrid" width="25" height="25" patternUnits="userSpaceOnUse">
+      <path d="M 25 0 L 0 0 0 25" fill="none" stroke="#FF2020" stroke-opacity="0.1" stroke-width="0.8"/>
+    </pattern>
+    <filter id="cadGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="3" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <rect width="800" height="500" fill="#050505"/>
+  <rect width="800" height="500" fill="url(#cadGrid)"/>
+  <rect x="18" y="18" width="764" height="464" fill="none" stroke="#8B0000" stroke-width="1.5"/>
+
+  <!-- Title Block -->
+  <rect x="18" y="438" width="764" height="44" fill="#0b0c10" stroke="#8B0000" stroke-width="1.2"/>
+  <text x="34" y="465" font-family="monospace" font-size="12" fill="#FFFFFF">SCHEMATIC: CHAKRA-RESQ-MK1 // TETHERED HUB &amp; MESH SWARM</text>
+  <text x="610" y="465" font-family="monospace" font-size="11" fill="#FF2020">REV 2.4 // SCALE NTS</text>
+
+  <!-- Tier 3: Sub-Drones (Top) -->
+  <g stroke="#FFFFFF" stroke-width="1.2" fill="none">
+    <g transform="translate(200,115)">
+      <polygon points="0,-16 26,0 0,16 -26,0" stroke="#FF2020"/>
+      <circle cx="-26" cy="0" r="10" stroke="#B3B3B3" stroke-dasharray="3 2"/>
+      <circle cx="26" cy="0" r="10" stroke="#B3B3B3" stroke-dasharray="3 2"/>
+      <text x="-38" y="-26" font-family="monospace" font-size="10" fill="#FFFFFF" stroke="none">SUB-DRONE A</text>
+    </g>
+    <g transform="translate(400,88)">
+      <polygon points="0,-16 26,0 0,16 -26,0" stroke="#FF2020"/>
+      <circle cx="-26" cy="0" r="10" stroke="#B3B3B3" stroke-dasharray="3 2"/>
+      <circle cx="26" cy="0" r="10" stroke="#B3B3B3" stroke-dasharray="3 2"/>
+      <text x="-38" y="-24" font-family="monospace" font-size="10" fill="#FFFFFF" stroke="none">SUB-DRONE B</text>
+    </g>
+    <g transform="translate(600,115)">
+      <polygon points="0,-16 26,0 0,16 -26,0" stroke="#FF2020"/>
+      <circle cx="-26" cy="0" r="10" stroke="#B3B3B3" stroke-dasharray="3 2"/>
+      <circle cx="26" cy="0" r="10" stroke="#B3B3B3" stroke-dasharray="3 2"/>
+      <text x="-38" y="-26" font-family="monospace" font-size="10" fill="#FFFFFF" stroke="none">SUB-DRONE C</text>
+    </g>
+  </g>
+
+  <!-- Wireless Mesh Vectors -->
+  <g stroke="#FF2020" stroke-width="1.5" stroke-dasharray="5 5">
+    <line x1="200" y1="131" x2="365" y2="215"/>
+    <line x1="400" y1="104" x2="400" y2="195"/>
+    <line x1="600" y1="131" x2="435" y2="215"/>
+  </g>
+  <text x="455" y="160" font-family="monospace" font-size="10" fill="#FF2020">WIRELESS MESH (2.4 / 5.8 GHz + LoRa SOS)</text>
+
+  <!-- Tier 2: Mother Drone CAD Wireframe (Center) -->
+  <g transform="translate(400,235)">
+    <polygon points="-75,0 -35,-28 35,-28 75,0 35,28 -35,28" fill="#101218" stroke="#FFFFFF" stroke-width="1.5"/>
+    <polygon points="-48,0 -22,-16 22,-16 48,0 22,16 -22,16" fill="none" stroke="#FF2020" stroke-width="1.5"/>
+    <circle cx="0" cy="0" r="9" fill="#FF2020" filter="url(#cadGlow)"/>
+    <line x1="-115" y1="-22" x2="-55" y2="-8" stroke="#B3B3B3" stroke-width="2"/>
+    <line x1="115" y1="-22" x2="55" y2="-8" stroke="#B3B3B3" stroke-width="2"/>
+    <circle cx="-115" cy="-22" r="22" fill="none" stroke="#FF2020" stroke-opacity="0.7" stroke-dasharray="4 3"/>
+    <circle cx="115" cy="-22" r="22" fill="none" stroke="#FF2020" stroke-opacity="0.7" stroke-dasharray="4 3"/>
+  </g>
+
+  <!-- Callouts around Mother Drone -->
+  <g font-family="monospace" font-size="10" fill="#B3B3B3">
+    <line x1="475" y1="235" x2="565" y2="235" stroke="#FF2020"/>
+    <text x="572" y="232" fill="#FFFFFF">CENTRAL COMMAND HUB</text>
+    <text x="572" y="246">TELEMETRY AGGREGATOR</text>
+
+    <line x1="325" y1="235" x2="235" y2="235" stroke="#FF2020"/>
+    <text x="65" y="232" fill="#FFFFFF">STEP-DOWN DC CONVERTER</text>
+    <text x="65" y="246">OPTICAL TRANSCEIVER</text>
+  </g>
+
+  <!-- Physical Wired Tether -->
+  <line x1="400" y1="263" x2="400" y2="355" stroke="#FF2020" stroke-width="4"/>
+  <line x1="400" y1="263" x2="400" y2="355" stroke="#FFFFFF" stroke-width="1" stroke-dasharray="8 6"/>
+  <text x="416" y="312" font-family="monospace" font-size="10" fill="#FF2020">PHYSICAL WIRED TETHER (POWER + DATA)</text>
+
+  <!-- Tier 1: Ground Station Wireframe (Bottom) -->
+  <rect x="315" y="355" width="170" height="58" rx="4" fill="#101218" stroke="#FFFFFF" stroke-width="1.5"/>
+  <rect x="330" y="368" width="60" height="32" fill="none" stroke="#FF2020" stroke-width="1.2"/>
+  <rect x="405" y="368" width="65" height="32" fill="none" stroke="#B3B3B3" stroke-width="1"/>
+  <text x="338" y="388" font-family="monospace" font-size="9" fill="#FF2020">WINCH</text>
+  <text x="415" y="388" font-family="monospace" font-size="9" fill="#FFFFFF">GCS CORE</text>
+
+  <text x="34" y="46" font-family="monospace" font-size="13" fill="#FF2020" letter-spacing="2">CHAKRA RESQ // CONCEPT 04 — ENGINEERING SYSTEM BLUEPRINT</text>
+</svg>

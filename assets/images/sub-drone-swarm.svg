@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <defs>
+    <linearGradient id="scanCone" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FF2020" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#FF2020" stop-opacity="0.02"/>
+    </linearGradient>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="4" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <pattern id="terrainGrid" width="40" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 24" fill="none" stroke="#8B0000" stroke-opacity="0.28" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="800" height="500" fill="#050505"/>
+  <!-- Perspective Disaster Terrain Mesh -->
+  <polygon points="0,350 800,350 800,500 0,500" fill="url(#terrainGrid)"/>
+  <path d="M0 375 Q140 340 280 370 T560 360 T800 380" fill="none" stroke="#8B0000" stroke-width="2" stroke-opacity="0.65"/>
+  <path d="M0 415 Q190 390 360 420 T690 400 L800 412" fill="none" stroke="#FF2020" stroke-width="1.2" stroke-opacity="0.35"/>
+
+  <!-- Wireless Mesh Links Between Sub-Drones -->
+  <g stroke="#FF2020" stroke-width="1.6" stroke-dasharray="6 6" stroke-opacity="0.7">
+    <line x1="150" y1="165" x2="305" y2="125"/>
+    <line x1="305" y1="125" x2="495" y2="130"/>
+    <line x1="495" y1="130" x2="655" y2="175"/>
+    <line x1="150" y1="165" x2="275" y2="235"/>
+    <line x1="275" y1="235" x2="530" y2="232"/>
+    <line x1="530" y1="232" x2="655" y2="175"/>
+    <line x1="305" y1="125" x2="275" y2="235"/>
+    <line x1="495" y1="130" x2="530" y2="232"/>
+  </g>
+
+  <!-- LiDAR Scan Cones -->
+  <polygon points="150,175 95,380 205,380" fill="url(#scanCone)"/>
+  <polygon points="275,245 215,435 335,435" fill="url(#scanCone)"/>
+  <polygon points="530,242 470,435 590,435" fill="url(#scanCone)"/>
+  <polygon points="655,185 600,385 710,385" fill="url(#scanCone)"/>
+
+  <!-- Detected SOS Target Marker on Terrain -->
+  <circle cx="275" cy="405" r="24" fill="none" stroke="#FF2020" stroke-width="2" stroke-dasharray="4 4"/>
+  <circle cx="275" cy="405" r="8" fill="#FF2020" filter="url(#glow)"/>
+  <text x="292" y="401" font-family="monospace" font-size="11" fill="#FFFFFF">SOS BEACON LOCKED</text>
+  <text x="292" y="416" font-family="monospace" font-size="10" fill="#FF2020">28.6139° N, 77.2090° E</text>
+
+  <!-- 5 Autonomous Sub-Drones -->
+  <g fill="#121419" stroke="#FF2020" stroke-width="1.8">
+    <!-- Drone 1 -->
+    <g transform="translate(150,165)">
+      <line x1="-32" y1="-10" x2="32" y2="-10" stroke="#4b5563" stroke-width="3"/>
+      <ellipse cx="-32" cy="-12" rx="18" ry="4" fill="#FF2020" fill-opacity="0.2"/>
+      <ellipse cx="32" cy="-12" rx="18" ry="4" fill="#FF2020" fill-opacity="0.2"/>
+      <rect x="-16" y="-8" width="32" height="14" rx="5"/>
+      <circle cx="0" cy="-1" r="4" fill="#FF2020" filter="url(#glow)"/>
+      <text x="-16" y="-22" font-family="monospace" font-size="10" fill="#FFFFFF" stroke="none">SR-01</text>
+    </g>
+    <!-- Drone 2 -->
+    <g transform="translate(305,125)">
+      <line x1="-30" y1="-10" x2="30" y2="-10" stroke="#4b5563" stroke-width="3"/>
+      <ellipse cx="-30" cy="-12" rx="17" ry="4" fill="#FF2020" fill-opacity="0.2"/>
+      <ellipse cx="30" cy="-12" rx="17" ry="4" fill="#FF2020" fill-opacity="0.2"/>
+      <rect x="-15" y="-8" width="30" height="14" rx="5"/>
+      <circle cx="0" cy="-1" r="4" fill="#FF2020" filter="url(#glow)"/>
+      <text x="-16" y="-22" font-family="monospace" font-size="10" fill="#FFFFFF" stroke="none">SR-02</text>
+    </g>
+    <!-- Drone 3 -->
+    <g transform="translate(495,130)">
+      <line x1="-30" y1="-10" x2="30" y2="-10" stroke="#4b5563" stroke-width="3"/>
+      <ellipse cx="-30" cy="-12" rx="17" ry="4" fill="#FF2020" fill-opacity="0.2"/>
+      <ellipse cx="30" cy="-12" rx="17" ry="4" fill="#FF2020" fill-opacity="0.2"/>
+      <rect x="-15" y="-8" width="30" height="14" rx="5"/>
+      <circle cx="0" cy="-1" r="4" fill="#FF2020" filter="url(#glow)"/>
+      <text x="-16" y="-22" font-family="monospace" font-size="10" fill="#FFFFFF" stroke="none">SR-03</text>
+    </g>
+    <!-- Drone 4 -->
+    <g transform="translate(275,235)">
+      <line x1="-34" y1="-10" x2="34" y2="-10" stroke="#4b5563" stroke-width="3"/>
+      <ellipse cx="-34" cy="-12" rx="20" ry="4.5" fill="#FF2020" fill-opacity="0.25"/>
+      <ellipse cx="34" cy="-12" rx="20" ry="4.5" fill="#FF2020" fill-opacity="0.25"/>
+      <rect x="-18" y="-8" width="36" height="15" rx="5"/>
+      <circle cx="0" cy="-1" r="4.5" fill="#FF2020" filter="url(#glow)"/>
+      <text x="-16" y="-22" font-family="monospace" font-size="10" fill="#FFFFFF" stroke="none">SR-04</text>
+    </g>
+    <!-- Drone 5 -->
+    <g transform="translate(530,232)">
+      <line x1="-32" y1="-10" x2="32" y2="-10" stroke="#4b5563" stroke-width="3"/>
+      <ellipse cx="-32" cy="-12" rx="18" ry="4" fill="#FF2020" fill-opacity="0.2"/>
+      <ellipse cx="32" cy="-12" rx="18" ry="4" fill="#FF2020" fill-opacity="0.2"/>
+      <rect x="-16" y="-8" width="32" height="14" rx="5"/>
+      <circle cx="0" cy="-1" r="4" fill="#FF2020" filter="url(#glow)"/>
+      <text x="-16" y="-22" font-family="monospace" font-size="10" fill="#FFFFFF" stroke="none">SR-05</text>
+    </g>
+    <!-- Drone 6 Relay Wing -->
+    <g transform="translate(655,175)">
+      <line x1="-28" y1="-10" x2="28" y2="-10" stroke="#4b5563" stroke-width="3"/>
+      <ellipse cx="-28" cy="-12" rx="16" ry="4" fill="#FF2020" fill-opacity="0.2"/>
+      <ellipse cx="28" cy="-12" rx="16" ry="4" fill="#FF2020" fill-opacity="0.2"/>
+      <rect x="-14" y="-8" width="28" height="13" rx="5"/>
+      <circle cx="0" cy="-1" r="3.8" fill="#FF2020" filter="url(#glow)"/>
+      <text x="-16" y="-22" font-family="monospace" font-size="10" fill="#FFFFFF" stroke="none">SR-06</text>
+    </g>
+  </g>
+
+  <text x="28" y="38" font-family="monospace" font-size="13" fill="#FF2020" letter-spacing="2">CHAKRA RESQ // CONCEPT 02 — AUTONOMOUS SUB-DRONE SWARM</text>
+</svg>

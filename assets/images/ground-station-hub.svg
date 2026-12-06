@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <defs>
+    <radialGradient id="gcsGlow" cx="50%" cy="60%" r="55%">
+      <stop offset="0%" stop-color="#8B0000" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#050505" stop-opacity="1"/>
+    </radialGradient>
+    <filter id="neon" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="4" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#ffffff" fill-opacity="0.06"/>
+    </pattern>
+  </defs>
+
+  <rect width="800" height="500" fill="#050505"/>
+  <rect width="800" height="500" fill="url(#dots)"/>
+  <rect width="800" height="500" fill="url(#gcsGlow)"/>
+
+  <!-- Ground Horizon -->
+  <line x1="40" y1="418" x2="760" y2="418" stroke="#8B0000" stroke-width="2" stroke-opacity="0.65"/>
+
+  <!-- Tether Cable Ascending to Mother Drone -->
+  <line x1="255" y1="205" x2="255" y2="25" stroke="#FF2020" stroke-opacity="0.35" stroke-width="9" filter="url(#neon)"/>
+  <line x1="255" y1="205" x2="255" y2="25" stroke="#FF2020" stroke-width="3.5"/>
+  <text x="270" y="65" font-family="monospace" font-size="11" fill="#FF2020">TO MOTHER DRONE (HVDC + FIBER)</text>
+
+  <!-- Tether Winch & Power Unit -->
+  <rect x="145" y="210" width="220" height="208" rx="10" fill="#101217" stroke="#8B0000" stroke-width="2"/>
+  <rect x="160" y="226" width="190" height="105" rx="6" fill="#08090c" stroke="#2c303a" stroke-width="1.5"/>
+  <!-- Cable Spool -->
+  <circle cx="255" cy="278" r="38" fill="#16181f" stroke="#FF2020" stroke-width="2"/>
+  <circle cx="255" cy="278" r="24" fill="none" stroke="#8B0000" stroke-width="5" stroke-dasharray="6 3"/>
+  <circle cx="255" cy="278" r="10" fill="#FF2020" filter="url(#neon)"/>
+  <!-- Power Conditioning Bars -->
+  <rect x="165" y="348" width="180" height="52" rx="4" fill="#0b0c10" stroke="#2d313b"/>
+  <rect x="178" y="362" width="38" height="10" rx="2" fill="#FF2020"/>
+  <rect x="224" y="362" width="38" height="10" rx="2" fill="#FF2020" fill-opacity="0.75"/>
+  <rect x="270" y="362" width="38" height="10" rx="2" fill="#8B0000"/>
+  <text x="178" y="388" font-family="monospace" font-size="10" fill="#B3B3B3">400V DC TETHER FEED: ACTIVE</text>
+
+  <!-- Ruggedized Command Console -->
+  <rect x="395" y="238" width="285" height="180" rx="10" fill="#12141a" stroke="#FF2020" stroke-width="2"/>
+  <!-- Dual Telemetry Displays -->
+  <rect x="415" y="256" width="118" height="86" rx="4" fill="#06070a" stroke="#FF2020" stroke-opacity="0.7"/>
+  <circle cx="474" cy="299" r="28" fill="none" stroke="#FF2020" stroke-opacity="0.45"/>
+  <circle cx="474" cy="299" r="14" fill="none" stroke="#FF2020" stroke-opacity="0.65"/>
+  <line x1="474" y1="299" x2="495" y2="280" stroke="#FF2020" stroke-width="2"/>
+  <circle cx="489" cy="285" r="3" fill="#FF2020" filter="url(#neon)"/>
+
+  <rect x="545" y="256" width="118" height="86" rx="4" fill="#06070a" stroke="#8B0000"/>
+  <polyline points="555,322 572,306 590,312 610,282 628,296 650,272" fill="none" stroke="#FF2020" stroke-width="2"/>
+  <text x="556" y="274" font-family="monospace" font-size="9" fill="#FFFFFF">MESH SIGNAL: 98%</text>
+  <text x="556" y="334" font-family="monospace" font-size="9" fill="#B3B3B3">SUB-DRONES: 05 LOCKED</text>
+
+  <!-- Control Deck -->
+  <rect x="415" y="356" width="248" height="44" rx="4" fill="#0b0c10" stroke="#2c303a"/>
+  <circle cx="440" cy="378" r="8" fill="#FF2020" filter="url(#neon)"/>
+  <rect x="462" y="370" width="60" height="16" rx="3" fill="#1c2029" stroke="#8B0000"/>
+  <rect x="532" y="370" width="60" height="16" rx="3" fill="#1c2029" stroke="#8B0000"/>
+  <rect x="602" y="370" width="46" height="16" rx="3" fill="#8B0000"/>
+
+  <!-- Directional Backup Antenna Mast -->
+  <line x1="650" y1="238" x2="650" y2="128" stroke="#9ca3af" stroke-width="4"/>
+  <path d="M625 142 Q650 112 675 142" fill="none" stroke="#FF2020" stroke-width="2.5"/>
+  <circle cx="650" cy="126" r="5" fill="#FF2020" filter="url(#neon)"/>
+
+  <text x="28" y="38" font-family="monospace" font-size="13" fill="#FF2020" letter-spacing="2">CHAKRA RESQ // CONCEPT 03 — GROUND CONTROL STATION</text>
+</svg>

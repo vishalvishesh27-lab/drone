@@ -1,0 +1,909 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CHAKRA RESQ — Intelligent Disaster Rescue &amp; Communication Drone Network</title>
+  <meta
+    name="description"
+    content="CHAKRA RESQ is an intelligent tethered Mother Drone and autonomous Sub-Drone mesh communication network for disaster rescue operations."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Orbitron:wght@600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="/css/styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Subtle Animated Circuit Backdrop -->
+  <div class="circuit-backdrop" aria-hidden="true"></div>
+
+  <!-- Sticky Navigation -->
+  <header class="site-header" id="site-header">
+    <nav class="nav-container" aria-label="Primary navigation">
+      <a href="#hero" class="brand-link" aria-label="CHAKRA RESQ Home">
+        <span class="brand-emblem" aria-hidden="true">
+          <svg viewBox="0 0 48 48" width="34" height="34">
+            <circle cx="24" cy="24" r="20" fill="none" stroke="#FF2020" stroke-width="2" stroke-dasharray="6 4" class="spin-slow" />
+            <circle cx="24" cy="24" r="12" fill="none" stroke="#8B0000" stroke-width="2" />
+            <polygon points="24,8 29,19 40,24 29,29 24,40 19,29 8,24 19,19" fill="none" stroke="#FFFFFF" stroke-width="1.5" />
+            <circle cx="24" cy="24" r="4" fill="#FF2020" />
+          </svg>
+        </span>
+        <span class="brand-text">
+          <strong>CHAKRA</strong><span>RESQ</span>
+        </span>
+      </a>
+
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#architecture">Architecture</a></li>
+        <li><a href="#technology">Technology</a></li>
+        <li><button type="button" class="nav-link-btn" data-open-videos>View Videos</button></li>
+        <li><a href="#simulation">Simulation</a></li>
+        <li><a href="#dashboard">Dashboard</a></li>
+        <li><a href="#gallery">Concept Design</a></li>
+        <li><a href="#team">Project Info</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <div class="nav-status-pill" id="nav-status-pill" title="Simulated network status">
+          <span class="status-dot active" aria-hidden="true"></span>
+          <span id="nav-status-label">DEMO MESH ONLINE</span>
+        </div>
+        <button
+          type="button"
+          class="menu-toggle"
+          id="menu-toggle"
+          aria-expanded="false"
+          aria-controls="mobile-drawer"
+          aria-label="Toggle navigation menu"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </nav>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-drawer" id="mobile-drawer" hidden>
+      <ul>
+        <li><a href="#about">About Project</a></li>
+        <li><a href="#architecture">Drone Architecture</a></li>
+        <li><a href="#technology">Technology</a></li>
+        <li><button type="button" class="drawer-link-btn" data-open-videos>View Videos</button></li>
+        <li><a href="#simulation">Network Simulation</a></li>
+        <li><a href="#dashboard">Mission Dashboard</a></li>
+        <li><a href="#gallery">Concept Design</a></li>
+        <li><a href="#team">Team &amp; Project Info</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- 1. HERO SECTION -->
+    <section class="hero-section" id="hero">
+      <canvas class="hero-canvas" id="hero-canvas" aria-hidden="true"></canvas>
+      <div class="hero-vignette" aria-hidden="true"></div>
+
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="hero-logo-lockup">
+            <div class="chakra-logo-anim" aria-hidden="true">
+              <svg viewBox="0 0 120 120" width="92" height="92">
+                <circle cx="60" cy="60" r="54" fill="none" stroke="#FF2020" stroke-opacity="0.35" stroke-width="1.5" stroke-dasharray="10 6" class="spin-slow" />
+                <circle cx="60" cy="60" r="42" fill="none" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="22 8" class="spin-reverse" />
+                <polygon points="60,14 70,46 102,60 70,74 60,106 50,74 18,60 50,46" fill="rgba(255,32,32,0.08)" stroke="#FF2020" stroke-width="2" />
+                <circle cx="60" cy="60" r="14" fill="#050505" stroke="#FFFFFF" stroke-width="2" />
+                <circle cx="60" cy="60" r="6" fill="#FF2020" class="pulse-core" />
+              </svg>
+            </div>
+            <div>
+              <span class="eyebrow">INTELLIGENT DISASTER RESCUE &amp; COMMUNICATION DRONE NETWORK</span>
+              <div class="hero-brand-title">CHAKRA <span>RESQ</span></div>
+            </div>
+          </div>
+
+          <h1 class="hero-heading">When Networks Fail, CHAKRA RESQ Connects Lives.</h1>
+
+          <p class="hero-subtitle">
+            An autonomous aerospace emergency relay architecture pairing a continuously powered,
+            <strong>wired-tethered Mother Drone</strong> with a wireless swarm of agile
+            <strong>rescue Sub-Drones</strong> to restore communications, map disaster zones,
+            and deliver live SOS coordinates when terrestrial networks collapse.
+          </p>
+
+          <div class="hero-cta-group">
+            <a href="#technology" class="btn btn-primary">
+              <span>Explore Our Technology</span>
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M5 12h14M13 5l7 7-7 7" />
+              </svg>
+            </a>
+            <button type="button" class="btn btn-secondary" data-open-videos>
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <polygon points="6 4 20 12 6 20 6 4" />
+              </svg>
+              <span>View Videos</span>
+            </button>
+            <a href="#simulation" class="btn btn-outline">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <circle cx="12" cy="12" r="9" />
+                <circle cx="12" cy="12" r="3" />
+              </svg>
+              <span>Launch Network Simulation</span>
+            </a>
+          </div>
+
+          <div class="hero-metrics">
+            <div class="hero-metric">
+              <span class="metric-value">24/7</span>
+              <span class="metric-label">Tethered Hub Endurance</span>
+            </div>
+            <div class="hero-metric">
+              <span class="metric-value">5+ Nodes</span>
+              <span class="metric-label">Wireless Sub-Drone Mesh</span>
+            </div>
+            <div class="hero-metric">
+              <span class="metric-value">&lt; 150ms</span>
+              <span class="metric-label">Simulated SOS Relay</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Hero Right Visual Card -->
+        <div class="hero-visual glass-card" aria-label="CHAKRA RESQ live aerial relay concept">
+          <div class="visual-badge">
+            <span class="pulse-dot"></span>
+            AERIAL RELAY SCHEMATIC
+          </div>
+          <svg viewBox="0 0 420 430" class="hero-drone-svg" role="img" aria-label="Tethered Mother Drone linked to Ground Station and wireless Sub-Drones">
+            <defs>
+              <filter id="heroRedGlow" x="-40%" y="-40%" width="180%" height="180%">
+                <feGaussianBlur stdDeviation="4" result="b" />
+                <feMerge><feMergeNode in="b" /><feMergeNode in="SourceGraphic" /></feMerge>
+              </filter>
+            </defs>
+            <!-- Wireless Mesh Arcs -->
+            <circle cx="210" cy="175" r="95" fill="none" stroke="#FF2020" stroke-opacity="0.22" stroke-dasharray="6 6" />
+            <circle cx="210" cy="175" r="145" fill="none" stroke="#8B0000" stroke-opacity="0.35" stroke-dasharray="4 8" />
+
+            <!-- Wireless Links to Sub-Drones -->
+            <g class="wireless-links" stroke="#FF2020" stroke-width="1.6" stroke-dasharray="6 6" stroke-opacity="0.75">
+              <line x1="210" y1="175" x2="75" y2="95" />
+              <line x1="210" y1="175" x2="345" y2="95" />
+              <line x1="210" y1="175" x2="65" y2="235" />
+              <line x1="210" y1="175" x2="355" y2="235" />
+              <line x1="210" y1="175" x2="210" y2="55" />
+            </g>
+
+            <!-- Physical Wired Tether (Ground Station -> Mother Drone) -->
+            <line x1="210" y1="205" x2="210" y2="365" stroke="#FF2020" stroke-opacity="0.35" stroke-width="10" />
+            <line x1="210" y1="205" x2="210" y2="365" stroke="#FF2020" stroke-width="4" />
+            <line x1="210" y1="205" x2="210" y2="365" stroke="#FFFFFF" stroke-width="1.2" stroke-dasharray="8 10" class="tether-flow" />
+
+            <!-- Sub-Drones -->
+            <g class="subdrone-float">
+              <g transform="translate(210,55)">
+                <circle r="14" fill="#0d0f14" stroke="#FF2020" stroke-width="1.5" />
+                <circle r="4" fill="#FF2020" />
+                <text y="-20" text-anchor="middle" fill="#B3B3B3" font-size="10" font-family="JetBrains Mono, monospace">SR-01</text>
+              </g>
+              <g transform="translate(75,95)">
+                <circle r="14" fill="#0d0f14" stroke="#FF2020" stroke-width="1.5" />
+                <circle r="4" fill="#FF2020" />
+                <text y="-20" text-anchor="middle" fill="#B3B3B3" font-size="10" font-family="JetBrains Mono, monospace">SR-02</text>
+              </g>
+              <g transform="translate(345,95)">
+                <circle r="14" fill="#0d0f14" stroke="#FF2020" stroke-width="1.5" />
+                <circle r="4" fill="#FF2020" />
+                <text y="-20" text-anchor="middle" fill="#B3B3B3" font-size="10" font-family="JetBrains Mono, monospace">SR-03</text>
+              </g>
+              <g transform="translate(65,235)">
+                <circle r="14" fill="#0d0f14" stroke="#FF2020" stroke-width="1.5" />
+                <circle r="4" fill="#FF2020" />
+                <text y="28" text-anchor="middle" fill="#B3B3B3" font-size="10" font-family="JetBrains Mono, monospace">SR-04</text>
+              </g>
+              <g transform="translate(355,235)">
+                <circle r="14" fill="#0d0f14" stroke="#FF2020" stroke-width="1.5" />
+                <circle r="4" fill="#FF2020" />
+                <text y="28" text-anchor="middle" fill="#B3B3B3" font-size="10" font-family="JetBrains Mono, monospace">SR-05</text>
+              </g>
+            </g>
+
+            <!-- Mother Drone Center -->
+            <g transform="translate(210,175)">
+              <line x1="-46" y1="-16" x2="46" y2="16" stroke="#374151" stroke-width="5" stroke-linecap="round" />
+              <line x1="46" y1="-16" x2="-46" y2="16" stroke="#374151" stroke-width="5" stroke-linecap="round" />
+              <circle cx="-46" cy="-16" r="13" fill="rgba(255,32,32,0.12)" stroke="#FF2020" stroke-width="1.2" />
+              <circle cx="46" cy="-16" r="13" fill="rgba(255,32,32,0.12)" stroke="#FF2020" stroke-width="1.2" />
+              <circle cx="-46" cy="16" r="13" fill="rgba(255,32,32,0.12)" stroke="#FF2020" stroke-width="1.2" />
+              <circle cx="46" cy="16" r="13" fill="rgba(255,32,32,0.12)" stroke="#FF2020" stroke-width="1.2" />
+              <polygon points="0,-24 28,-8 28,12 0,26 -28,12 -28,-8" fill="#111319" stroke="#FF2020" stroke-width="2" />
+              <circle r="9" fill="#FF2020" filter="url(#heroRedGlow)" />
+              <circle r="3.5" fill="#FFFFFF" />
+              <text x="40" y="4" fill="#FFFFFF" font-size="11" font-family="JetBrains Mono, monospace">MOTHER DRONE</text>
+            </g>
+
+            <!-- Ground Station Base -->
+            <g transform="translate(210,378)">
+              <rect x="-78" y="-22" width="156" height="44" rx="8" fill="#0e1015" stroke="#8B0000" stroke-width="2" />
+              <circle cx="-48" cy="0" r="9" fill="#FF2020" fill-opacity="0.25" stroke="#FF2020" />
+              <circle cx="-48" cy="0" r="3.5" fill="#FF2020" />
+              <text x="12" y="4" text-anchor="middle" fill="#FFFFFF" font-size="11" font-family="JetBrains Mono, monospace">GROUND STATION</text>
+            </g>
+
+            <!-- Legend Tag -->
+            <text x="225" y="290" fill="#FF2020" font-size="10" font-family="JetBrains Mono, monospace">WIRED TETHER</text>
+            <text x="225" y="304" fill="#B3B3B3" font-size="9" font-family="JetBrains Mono, monospace">Power + Fiber Data</text>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. ABOUT THE PROJECT -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">01 // MISSION OVERVIEW</span>
+          <h2>Why CHAKRA RESQ Exists</h2>
+          <p>
+            During catastrophic disasters, cellular towers lose power, fiber trunks sever, and rescue teams
+            operate blind. CHAKRA RESQ establishes an instant aerial communications canopy within minutes.
+          </p>
+        </div>
+
+        <div class="about-grid">
+          <article class="glass-card about-card">
+            <h3>The Communication Blackout Problem</h3>
+            <p>
+              In the critical first 72 hours after floods, earthquakes, cyclones, and landslides, damaged
+              base stations and power outages cut off stranded survivors from emergency responders. Conventional
+              battery-only drones run out of power in 20–35 minutes and cannot sustain continuous area-wide
+              command coverage.
+            </p>
+          </article>
+
+          <article class="glass-card about-card">
+            <h3>The Tethered Mother + Swarm Solution</h3>
+            <p>
+              CHAKRA RESQ deploys a heavy-lift <strong>Mother Drone</strong> linked to a mobile
+              <strong>Ground Station</strong> via a physical armored tether carrying continuous DC power and
+              high-bandwidth wired data. Hovering above obstacles, the Mother Drone acts as a persistent
+              aerial command tower for agile wireless <strong>Sub-Drones</strong> that scout terrain, collect
+              SOS beacons, and transmit GPS coordinates back to rescue control.
+            </p>
+          </article>
+        </div>
+
+        <!-- Interactive Disaster Scenario Selector -->
+        <div class="scenario-panel glass-card">
+          <div class="scenario-tabs" role="tablist" aria-label="Disaster deployment scenarios">
+            <button type="button" class="scenario-tab active" role="tab" aria-selected="true" data-scenario="floods">Floods</button>
+            <button type="button" class="scenario-tab" role="tab" aria-selected="false" data-scenario="earthquakes">Earthquakes</button>
+            <button type="button" class="scenario-tab" role="tab" aria-selected="false" data-scenario="cyclones">Cyclones</button>
+            <button type="button" class="scenario-tab" role="tab" aria-selected="false" data-scenario="landslides">Landslides</button>
+          </div>
+          <div class="scenario-content" id="scenario-content">
+            <div class="scenario-text">
+              <h3 id="scenario-title">Flash Floods &amp; Submerged Zones</h3>
+              <p id="scenario-desc">
+                Submerged roads block ground vehicles and power grids shut down. The tethered Mother Drone
+                hovers safely above floodwaters while Sub-Drones scan rooftops, locate stranded civilians,
+                and relay GPS SOS coordinates directly to boat rescue teams.
+              </p>
+            </div>
+            <div class="scenario-stats">
+              <div class="stat-box">
+                <span class="stat-label">Primary Threat</span>
+                <strong id="scenario-threat">Grid Collapse &amp; Isolated Rooftops</strong>
+              </div>
+              <div class="stat-box">
+                <span class="stat-label">Sub-Drone Role</span>
+                <strong id="scenario-role">Thermal Sweep &amp; Wi-Fi/LoRa SOS Pickup</strong>
+              </div>
+              <div class="stat-box">
+                <span class="stat-label">Mother Drone Altitude</span>
+                <strong id="scenario-alt">80m–120m Persistent Relay</strong>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. DRONE ARCHITECTURE (INTERACTIVE SYSTEM DIAGRAM) -->
+    <section class="section section-alt" id="architecture">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">02 // SYSTEM ARCHITECTURE</span>
+          <h2>Hybrid Wired-Tether &amp; Wireless Mesh Architecture</h2>
+          <p>
+            Inspect how physical power and wired telemetry combine with wireless Sub-Drone mesh networking.
+            Select any signal layer below to trace live packet paths across the network.
+          </p>
+        </div>
+
+        <div class="arch-controls" role="group" aria-label="Architecture flow modes">
+          <button type="button" class="arch-btn active" data-flow="all">All Network Flows</button>
+          <button type="button" class="arch-btn" data-flow="power">Power Flow</button>
+          <button type="button" class="arch-btn" data-flow="command">Command Flow</button>
+          <button type="button" class="arch-btn" data-flow="data">Data Flow</button>
+          <button type="button" class="arch-btn" data-flow="sos">SOS Communication Flow</button>
+        </div>
+
+        <div class="arch-stage glass-card">
+          <div class="arch-legend">
+            <span class="legend-item">
+              <span class="legend-line wired"></span>
+              Physical Wired Tether (Continuous Power + Fiber Data)
+            </span>
+            <span class="legend-item">
+              <span class="legend-line wireless"></span>
+              Wireless RF / LoRa Mesh Links (Commands, Telemetry &amp; SOS)
+            </span>
+          </div>
+
+          <svg id="arch-svg" viewBox="0 0 980 420" class="arch-diagram-svg" role="img" aria-label="Interactive system diagram from Ground Station through Wired Tether to Mother Drone and Wireless Sub-Drones">
+            <defs>
+              <filter id="archGlow" x="-40%" y="-40%" width="180%" height="180%">
+                <feGaussianBlur stdDeviation="4" result="b" />
+                <feMerge><feMergeNode in="b" /><feMergeNode in="SourceGraphic" /></feMerge>
+              </filter>
+            </defs>
+
+            <!-- Stage Columns Background Labels -->
+            <text x="115" y="34" text-anchor="middle" class="arch-col-label">1. GROUND STATION</text>
+            <text x="275" y="34" text-anchor="middle" class="arch-col-label">2. WIRED TETHER</text>
+            <text x="470" y="34" text-anchor="middle" class="arch-col-label">3. MOTHER DRONE</text>
+            <text x="670" y="34" text-anchor="middle" class="arch-col-label">4. WIRELESS NETWORK</text>
+            <text x="855" y="34" text-anchor="middle" class="arch-col-label">5. SUB-DRONES</text>
+
+            <!-- Physical Wired Tether Path -->
+            <line id="link-tether-casing" x1="185" y1="215" x2="395" y2="215" stroke="#8B0000" stroke-width="14" stroke-linecap="round" stroke-opacity="0.4" />
+            <line id="link-tether" x1="185" y1="215" x2="395" y2="215" stroke="#FF2020" stroke-width="5" stroke-linecap="round" />
+            <text x="290" y="192" text-anchor="middle" class="arch-link-badge">PHYSICAL TETHER CABLE</text>
+            <text x="290" y="242" text-anchor="middle" class="arch-link-sub">HVDC Power + Wired Data</text>
+
+            <!-- Wireless Links (Mother Drone -> Sub-Drones) -->
+            <g id="wireless-group">
+              <path id="link-w1" d="M 545 198 C 635 160, 700 100, 785 95" fill="none" stroke="#FF2020" stroke-width="2.2" stroke-dasharray="7 6" />
+              <path id="link-w2" d="M 545 215 C 635 215, 700 215, 785 215" fill="none" stroke="#FF2020" stroke-width="2.2" stroke-dasharray="7 6" />
+              <path id="link-w3" d="M 545 232 C 635 270, 700 330, 785 335" fill="none" stroke="#FF2020" stroke-width="2.2" stroke-dasharray="7 6" />
+              <text x="665" y="135" text-anchor="middle" class="arch-link-badge">WIRELESS MESH</text>
+              <text x="665" y="295" text-anchor="middle" class="arch-link-sub">2.4 / 5.8 GHz + LoRa SOS</text>
+            </g>
+
+            <!-- Animated Particles Layer (Driven by JS) -->
+            <g id="arch-particles"></g>
+
+            <!-- Node 1: Ground Station -->
+            <g class="arch-node" transform="translate(115,215)">
+              <rect x="-70" y="-58" width="140" height="116" rx="14" fill="#0d0f14" stroke="#FF2020" stroke-width="2" />
+              <circle cx="0" cy="-18" r="14" fill="rgba(255,32,32,0.16)" stroke="#FF2020" stroke-width="1.5" />
+              <circle cx="0" cy="-18" r="5" fill="#FF2020" filter="url(#archGlow)" />
+              <text x="0" y="14" text-anchor="middle" class="arch-node-title">Ground Station</text>
+              <text x="0" y="32" text-anchor="middle" class="arch-node-sub">Power Supply &amp; GCS</text>
+            </g>
+
+            <!-- Node 2: Mother Drone -->
+            <g class="arch-node" transform="translate(470,215)">
+              <polygon points="-75,0 -44,-54 44,-54 75,0 44,54 -44,54" fill="#101218" stroke="#FF2020" stroke-width="2.2" />
+              <circle cx="0" cy="-14" r="14" fill="rgba(255,32,32,0.2)" stroke="#FFFFFF" stroke-width="1.5" />
+              <circle cx="0" cy="-14" r="5.5" fill="#FF2020" filter="url(#archGlow)" />
+              <text x="0" y="16" text-anchor="middle" class="arch-node-title">Mother Drone</text>
+              <text x="0" y="33" text-anchor="middle" class="arch-node-sub">Central Relay Hub</text>
+            </g>
+
+            <!-- Node 3: Sub-Drones (3 representative nodes) -->
+            <g class="arch-node" transform="translate(855,95)">
+              <rect x="-70" y="-34" width="140" height="68" rx="12" fill="#0d0f14" stroke="#8B0000" stroke-width="2" />
+              <circle cx="-44" cy="0" r="6" fill="#FF2020" />
+              <text x="10" y="-4" text-anchor="middle" class="arch-node-title">Sub-Drone 01</text>
+              <text x="10" y="14" text-anchor="middle" class="arch-node-sub">Sector Alpha Scan</text>
+            </g>
+            <g class="arch-node" transform="translate(855,215)">
+              <rect x="-70" y="-34" width="140" height="68" rx="12" fill="#0d0f14" stroke="#FF2020" stroke-width="2" />
+              <circle cx="-44" cy="0" r="6" fill="#FF2020" filter="url(#archGlow)" />
+              <text x="10" y="-4" text-anchor="middle" class="arch-node-title">Sub-Drone 02</text>
+              <text x="10" y="14" text-anchor="middle" class="arch-node-sub">SOS Beacon Node</text>
+            </g>
+            <g class="arch-node" transform="translate(855,335)">
+              <rect x="-70" y="-34" width="140" height="68" rx="12" fill="#0d0f14" stroke="#8B0000" stroke-width="2" />
+              <circle cx="-44" cy="0" r="6" fill="#FF2020" />
+              <text x="10" y="-4" text-anchor="middle" class="arch-node-title">Sub-Drone 03+</text>
+              <text x="10" y="14" text-anchor="middle" class="arch-node-sub">Mesh Perimeter</text>
+            </g>
+          </svg>
+
+          <div class="arch-flow-summary" id="arch-flow-summary">
+            <strong id="arch-flow-title">All Network Flows Active</strong>
+            <p id="arch-flow-desc">
+              Continuous power and full-duplex command/telemetry travel over the physical tether between the Ground Station and Mother Drone, while the Mother Drone distributes wireless commands and collects telemetry &amp; SOS alerts from all Sub-Drones.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. TECHNOLOGY SECTION -->
+    <section class="section" id="technology">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">03 // CORE TECHNOLOGIES</span>
+          <h2>Aerospace &amp; Robotics Engineering Stack</h2>
+          <p>
+            Every subsystem of CHAKRA RESQ is engineered for resilient operation in zero-infrastructure
+            disaster zones.
+          </p>
+        </div>
+
+        <div class="tech-grid">
+          <article class="glass-card tech-card">
+            <div class="tech-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path d="M12 2v5M12 17v5M4.9 4.9l3.5 3.5M15.6 15.6l3.5 3.5M2 12h5M17 12h5M4.9 19.1l3.5-3.5M15.6 8.4l3.5-3.5" />
+                <circle cx="12" cy="12" r="3.5" />
+              </svg>
+            </div>
+            <h3>Mother Drone</h3>
+            <p>
+              Heavy-lift tethered aerial command hub delivering persistent elevation, stabilized line-of-sight,
+              and uninterrupted power-over-tether relay operations.
+            </p>
+            <span class="tech-pill">Tethered Endurance: Continuous</span>
+          </article>
+
+          <article class="glass-card tech-card">
+            <div class="tech-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8">
+                <circle cx="12" cy="5" r="2.5" />
+                <circle cx="5" cy="18" r="2.5" />
+                <circle cx="19" cy="18" r="2.5" />
+                <path d="M10.5 7.2 6.5 15.8M13.5 7.2l4 8.6M7.5 18h9" />
+              </svg>
+            </div>
+            <h3>Sub-Drone Network</h3>
+            <p>
+              Agile wireless scout drones operating in coordinated sectors around the Mother Drone to scan
+              collapsed terrain and extend emergency coverage.
+            </p>
+            <span class="tech-pill">Self-Healing Wireless Mesh</span>
+          </article>
+
+          <article class="glass-card tech-card">
+            <div class="tech-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path d="M4.9 19.1C1 15.2 1 8.8 4.9 4.9M8.5 15.5a5 5 0 0 1 0-7M19.1 4.9c3.9 3.9 3.9 10.3 0 14.2M15.5 8.5a5 5 0 0 1 0 7" />
+                <circle cx="12" cy="12" r="2" />
+              </svg>
+            </div>
+            <h3>Emergency Communication Relay</h3>
+            <p>
+              Multi-band RF and low-power LoRa transceiver bridge enabling survivors and first responders to
+              exchange distress beacons without cellular towers.
+            </p>
+            <span class="tech-pill">Zero-Tower SOS Bridge</span>
+          </article>
+
+          <article class="glass-card tech-card">
+            <div class="tech-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path d="M12 21s-6-5.7-6-11a6 6 0 1 1 12 0c0 5.3-6 11-6 11Z" />
+                <circle cx="12" cy="10" r="2.5" />
+              </svg>
+            </div>
+            <h3>GPS and Location Tracking</h3>
+            <p>
+              Real-time coordinate tagging pairs every distress ping and thermal detection with precise latitude,
+              longitude, and sector vectors for dispatch.
+            </p>
+            <span class="tech-pill">Pinpoint Victim Geo-Tagging</span>
+          </article>
+
+          <article class="glass-card tech-card">
+            <div class="tech-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7-10-7-10-7Z" />
+                <circle cx="12" cy="12" r="3" />
+              </svg>
+            </div>
+            <h3>Disaster Monitoring</h3>
+            <p>
+              Continuous optical, thermal, and environmental telemetry streams help teams assess flood levels,
+              structural collapse, and safe landing corridors.
+            </p>
+            <span class="tech-pill">Live Sector Situational Awareness</span>
+          </article>
+
+          <article class="glass-card tech-card">
+            <div class="tech-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8">
+                <rect x="6" y="6" width="12" height="12" rx="2" />
+                <path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4" />
+              </svg>
+            </div>
+            <h3>AI-Assisted Rescue</h3>
+            <p>
+              Onboard edge inference prioritizes high-probability survivor signatures, optimizes Sub-Drone
+              patrol routes, and prevents sector overlap.
+            </p>
+            <span class="tech-pill">Edge Priority Triage</span>
+          </article>
+
+          <article class="glass-card tech-card tech-card-wide">
+            <div class="tech-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8">
+                <rect x="2" y="4" width="20" height="13" rx="2" />
+                <path d="M8 21h8M12 17v4M6 10l3 2 3-4 4 3 2-2" />
+              </svg>
+            </div>
+            <div>
+              <h3>Ground Control Station</h3>
+              <p>
+                Ruggedized field command terminal combining motorized tether tension management, high-voltage
+                power conditioning, and mission telemetry visualization for rescue coordinators.
+              </p>
+              <span class="tech-pill">Power Conditioning + Mission Command</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. INTERACTIVE DRONE NETWORK SIMULATION -->
+    <section class="section section-alt" id="simulation">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">05 // INTERACTIVE SIMULATION</span>
+          <h2>Live Drone Network Simulation</h2>
+          <p>
+            Interactive browser-based demonstration of the tethered Mother Drone and wireless Sub-Drone swarm.
+          </p>
+          <div class="demo-disclaimer" role="note">
+            SIMULATED DEMONSTRATION — Runs locally in your browser; not connected to real flight hardware.
+          </div>
+        </div>
+
+        <div class="sim-layout">
+          <div class="sim-stage-wrap glass-card">
+            <div class="sim-toolbar">
+              <div class="sim-status-row">
+                <span class="sim-pill" id="sim-run-pill">SIMULATION: RUNNING</span>
+                <span class="sim-pill" id="sim-net-pill">NETWORK: CONNECTED</span>
+                <span class="sim-pill" id="sim-count-pill">SUB-DRONES: 5</span>
+              </div>
+              <div class="sim-sos-banner" id="sim-sos-banner" hidden>
+                <strong>SOS ALERT ACTIVE</strong>
+                <span id="sim-sos-details">SR-03 @ 28.6139° N, 77.2090° E -> Mother Drone -> Ground Station</span>
+              </div>
+            </div>
+
+            <div class="sim-canvas-container">
+              <canvas id="sim-canvas" width="840" height="520" aria-label="Interactive simulation of Ground Station, Mother Drone, and Sub-Drones"></canvas>
+            </div>
+
+            <div class="sim-controls" role="group" aria-label="Simulation controls">
+              <button type="button" class="btn btn-primary" id="btn-sim-start">Start Simulation</button>
+              <button type="button" class="btn btn-secondary" id="btn-sim-stop">Stop Simulation</button>
+              <button type="button" class="btn btn-outline" id="btn-sim-reset">Reset Simulation</button>
+              <button type="button" class="btn btn-outline" id="btn-add-drone">+ Add Sub-Drone</button>
+              <button type="button" class="btn btn-outline" id="btn-remove-drone">- Remove Sub-Drone</button>
+              <button type="button" class="btn btn-alert" id="btn-send-sos">Send Emergency Signal</button>
+              <button type="button" class="btn btn-outline" id="btn-toggle-network">Toggle Network Status</button>
+            </div>
+          </div>
+
+          <!-- Side Telemetry & Event Log -->
+          <aside class="sim-sidebar glass-card" aria-label="Simulation telemetry log">
+            <h3>Simulated Mission Log</h3>
+            <p class="sidebar-hint">Click any Sub-Drone in the canvas or press <strong>Send Emergency Signal</strong> to trace an SOS relay.</p>
+            <div class="sim-inspector" id="sim-inspector">
+              <div class="inspector-row"><span>Mother Drone</span><strong id="insp-mother">CONNECTED (TETHERED)</strong></div>
+              <div class="inspector-row"><span>Ground Link</span><strong id="insp-ground">400V DC + 1Gbps FIBER</strong></div>
+              <div class="inspector-row"><span>Last SOS GPS</span><strong id="insp-gps">Standby — No active SOS</strong></div>
+            </div>
+            <ul class="sim-log-list" id="sim-log-list" aria-live="polite"></ul>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. MISSION DASHBOARD -->
+    <section class="section section-alt" id="dashboard">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">06 // TELEMETRY OVERVIEW</span>
+          <h2>Mission Control Dashboard</h2>
+          <p>
+            Real-time locally generated telemetry synced with the network simulation above.
+          </p>
+          <div class="demo-disclaimer" role="note">
+            SIMULATED TELEMETRY — All counters and signal values are generated locally for demonstration.
+          </div>
+        </div>
+
+        <div class="dashboard-grid">
+          <article class="glass-card dash-card">
+            <div class="dash-top">
+              <span class="dash-label">Mother Drone Status</span>
+              <span class="dash-indicator online" id="dash-mother-dot"></span>
+            </div>
+            <div class="dash-value" id="dash-mother-status">CONNECTED</div>
+            <p class="dash-sub" id="dash-mother-sub">Physical tether locked · 104m altitude</p>
+          </article>
+
+          <article class="glass-card dash-card">
+            <div class="dash-top">
+              <span class="dash-label">Connected Sub-Drones</span>
+              <span class="dash-badge">ACTIVE SWARM</span>
+            </div>
+            <div class="dash-value counter" id="dash-drone-count">5</div>
+            <p class="dash-sub">Autonomous sector units linked to hub</p>
+          </article>
+
+          <article class="glass-card dash-card">
+            <div class="dash-top">
+              <span class="dash-label">Network Signal Strength</span>
+              <span class="dash-badge" id="dash-signal-quality">OPTIMAL</span>
+            </div>
+            <div class="dash-value"><span id="dash-signal-pct">96</span>%</div>
+            <div class="progress-track" aria-hidden="true">
+              <div class="progress-fill" id="dash-signal-bar" style="width: 96%;"></div>
+            </div>
+          </article>
+
+          <article class="glass-card dash-card">
+            <div class="dash-top">
+              <span class="dash-label">Battery Status</span>
+              <span class="dash-badge">TETHER + SWARM AVG</span>
+            </div>
+            <div class="dash-value"><span id="dash-battery-pct">88</span>%</div>
+            <p class="dash-sub" id="dash-battery-sub">Mother Drone: 100% Tether Fed</p>
+          </article>
+
+          <article class="glass-card dash-card">
+            <div class="dash-top">
+              <span class="dash-label">Active Rescue Missions</span>
+              <span class="dash-badge">SIMULATED</span>
+            </div>
+            <div class="dash-value" id="dash-missions-count">3</div>
+            <p class="dash-sub">Flood Zone B, Sector 4 Ridge, Coastal Grid</p>
+          </article>
+
+          <article class="glass-card dash-card dash-card-sos" id="dash-sos-card">
+            <div class="dash-top">
+              <span class="dash-label">SOS Alerts</span>
+              <span class="dash-indicator alert" id="dash-sos-dot"></span>
+            </div>
+            <div class="dash-value" id="dash-sos-count">0</div>
+            <p class="dash-sub" id="dash-sos-sub">No active distress beacon</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. GALLERY / CONCEPT DESIGN -->
+    <section class="section" id="gallery">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">07 // CONCEPT DESIGN &amp; BLUEPRINTS</span>
+          <h2>Engineering Illustrations &amp; Hardware Concepts</h2>
+          <p>
+            Click any concept design to open the full-resolution technical viewer.
+          </p>
+        </div>
+
+        <div class="gallery-grid">
+          <figure class="glass-card gallery-card">
+            <button type="button" class="gallery-trigger" data-img="/assets/images/mother-drone-concept.svg" data-title="Concept 01 — Tethered Mother Drone" data-caption="Heavy-lift central relay drone with armored DC power &amp; fiber tether coupling.">
+              <img src="/assets/images/mother-drone-concept.svg" alt="CHAKRA RESQ tethered Mother Drone concept illustration" loading="lazy" />
+            </button>
+            <figcaption>
+              <h3>Tethered Mother Drone</h3>
+              <p>Continuous ground-powered command hub with 360° RF &amp; optical relay dome.</p>
+            </figcaption>
+          </figure>
+
+          <figure class="glass-card gallery-card">
+            <button type="button" class="gallery-trigger" data-img="/assets/images/sub-drone-swarm.svg" data-title="Concept 02 — Autonomous Sub-Drone Swarm" data-caption="Coordinated wireless rescue drones sweeping disaster terrain with LiDAR &amp; SOS receivers.">
+              <img src="/assets/images/sub-drone-swarm.svg" alt="CHAKRA RESQ autonomous Sub-Drone swarm scanning disaster terrain" loading="lazy" />
+            </button>
+            <figcaption>
+              <h3>Sub-Drone Rescue Swarm</h3>
+              <p>Multi-node aerial mesh locating survivors and locking GPS SOS coordinates.</p>
+            </figcaption>
+          </figure>
+
+          <figure class="glass-card gallery-card">
+            <button type="button" class="gallery-trigger" data-img="/assets/images/ground-station-hub.svg" data-title="Concept 03 — Ground Control Station" data-caption="Field-deployable winch spool, 400V DC tether conditioner, and telemetry displays.">
+              <img src="/assets/images/ground-station-hub.svg" alt="CHAKRA RESQ ruggedized Ground Control Station and tether winch" loading="lazy" />
+            </button>
+            <figcaption>
+              <h3>Ground Control Station</h3>
+              <p>Motorized tether spool, power regulation, and emergency mission dashboard terminal.</p>
+            </figcaption>
+          </figure>
+
+          <figure class="glass-card gallery-card">
+            <button type="button" class="gallery-trigger" data-img="/assets/images/system-blueprint.svg" data-title="Concept 04 — System CAD Blueprint" data-caption="Three-tier engineering schematic distinguishing the physical tether from the wireless swarm.">
+              <img src="/assets/images/system-blueprint.svg" alt="CHAKRA RESQ technical engineering blueprint schematic" loading="lazy" />
+            </button>
+            <figcaption>
+              <h3>System Engineering Blueprint</h3>
+              <p>Full three-tier architecture linking GCS, wired tether, Mother Drone, and Sub-Drones.</p>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. TEAM / PROJECT INFORMATION (EDITABLE) -->
+    <section class="section section-alt" id="team">
+      <div class="container">
+        <div class="section-header team-header">
+          <div>
+            <span class="section-tag">08 // ACADEMIC &amp; INNOVATION DOSSIER</span>
+            <h2>Team &amp; Project Information</h2>
+            <p>Customize these project presentation details for demos or faculty reviews (saved locally in browser).</p>
+          </div>
+          <div class="team-actions">
+            <button type="button" class="btn btn-secondary" id="btn-edit-project">Edit Project Info</button>
+            <button type="button" class="btn btn-primary" id="btn-save-project" hidden>Save Changes</button>
+            <button type="button" class="btn btn-outline" id="btn-reset-project" hidden>Reset Defaults</button>
+          </div>
+        </div>
+
+        <div class="team-grid" id="team-grid">
+          <article class="glass-card info-card">
+            <span class="info-label">Project Name</span>
+            <h3 data-field="projectName" contenteditable="false">CHAKRA RESQ — Intelligent Disaster Rescue &amp; Communication Drone Network</h3>
+          </article>
+
+          <article class="glass-card info-card">
+            <span class="info-label">Project Objective</span>
+            <p data-field="objective" contenteditable="false">
+              To engineer a rapid-deployment hybrid drone network that restores emergency communication,
+              tracks SOS signals with GPS precision, and assists first responders during total infrastructure blackouts.
+            </p>
+          </article>
+
+          <article class="glass-card info-card">
+            <span class="info-label">Core Innovation</span>
+            <p data-field="innovation" contenteditable="false">
+              Combines a continuously powered, physically tethered Mother Drone acting as a persistent skyward
+              command hub with an agile wireless Sub-Drone swarm — overcoming conventional 30-minute drone flight limits.
+            </p>
+          </article>
+
+          <article class="glass-card info-card">
+            <span class="info-label">Future Scope</span>
+            <p data-field="futureScope" contenteditable="false">
+              Integration of thermal-vision survivor AI, automated medical payload micro-drops, multi-Mother-Drone
+              corridor chaining, and solar-hybrid portable Ground Control Stations.
+            </p>
+          </article>
+
+          <article class="glass-card info-card info-card-wide">
+            <span class="info-label">College Project Presentation</span>
+            <p data-field="presentation" contenteditable="false">
+              Department of Aerospace, Robotics &amp; Embedded Systems Innovation Showcase · Team CHAKRA RESQ ·
+              Prototype Architecture, Live Simulation &amp; Field Telemetry Demonstration (2026).
+            </p>
+          </article>
+        </div>
+        <p class="save-feedback" id="project-save-feedback" aria-live="polite"></p>
+      </div>
+    </section>
+
+    <!-- 10. CONTACT SECTION -->
+    <section class="section" id="contact">
+      <div class="container contact-grid">
+        <div class="contact-info">
+          <span class="section-tag">09 // CONNECT WITH TEAM CHAKRA RESQ</span>
+          <h2>Collaborate or Request a Project Demo</h2>
+          <p>
+            Have questions about the hardware design, tether power budget, wireless mesh routing, or college
+            exhibition schedule? Send us a message using the form.
+          </p>
+          <div class="glass-card contact-note">
+            <strong>Demo Submission Mode</strong>
+            <p>
+              No external backend server is configured for this local project build. Submitting the form validates
+              all fields and generates a local demo confirmation receipt.
+            </p>
+          </div>
+        </div>
+
+        <form class="glass-card contact-form" id="contact-form" novalidate>
+          <div class="form-group">
+            <label for="contact-name">Full Name</label>
+            <input type="text" id="contact-name" name="name" placeholder="e.g., Aarav Sharma" required />
+            <span class="field-error" id="err-name"></span>
+          </div>
+
+          <div class="form-group">
+            <label for="contact-email">Email Address</label>
+            <input type="email" id="contact-email" name="email" placeholder="e.g., aarav@college.edu" required />
+            <span class="field-error" id="err-email"></span>
+          </div>
+
+          <div class="form-group">
+            <label for="contact-subject">Subject</label>
+            <input type="text" id="contact-subject" name="subject" placeholder="Project Inquiry / Demo Request" required />
+            <span class="field-error" id="err-subject"></span>
+          </div>
+
+          <div class="form-group">
+            <label for="contact-message">Message</label>
+            <textarea id="contact-message" name="message" rows="4" placeholder="Write your message for Team CHAKRA RESQ..." required></textarea>
+            <span class="field-error" id="err-message"></span>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-full">Submit Inquiry (Demo)</button>
+
+          <div class="form-success" id="contact-success" hidden role="status">
+            <strong>Demo Submission Recorded</strong>
+            <p id="contact-success-text"></p>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>CHAKRA RESQ</strong>
+        <p>Intelligent Disaster Rescue &amp; Communication Drone Network</p>
+      </div>
+      <div class="footer-links">
+        <a href="#hero">Top</a>
+        <a href="#architecture">Architecture</a>
+        <button type="button" class="footer-link-btn" data-open-videos>View Videos</button>
+        <a href="#simulation">Simulation</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <p class="footer-copy">College Innovation Project · Local Interactive Prototype</p>
+    </div>
+  </footer>
+
+  <!-- Concept Image Lightbox Modal -->
+  <div class="lightbox" id="lightbox" hidden role="dialog" aria-modal="true" aria-labelledby="lightbox-title">
+    <div class="lightbox-backdrop" id="lightbox-backdrop"></div>
+    <div class="lightbox-dialog glass-card">
+      <button type="button" class="lightbox-close" id="lightbox-close" aria-label="Close concept viewer">&times;</button>
+      <img id="lightbox-img" src="" alt="" />
+      <div class="lightbox-caption">
+        <h3 id="lightbox-title"></h3>
+        <p id="lightbox-desc"></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Single Video Popup Modal (Pure Video Player, No Titles or Text) -->
+  <div class="video-modal" id="video-modal" hidden role="dialog" aria-modal="true" aria-label="Project Video">
+    <div class="video-modal-backdrop" id="video-modal-backdrop"></div>
+    <div class="video-modal-dialog glass-card">
+      <button type="button" class="video-modal-close" id="video-modal-close" aria-label="Close video">&times;</button>
+      <div class="video-modal-grid">
+        <div class="video-modal-item">
+          <video controls preload="metadata" playsinline>
+            <source src="/videos/video1%20-%20MERGE%20-%20Videobolt.net.mp4" type="video/mp4" />
+          </video>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="/js/main.js" defer></script>
+</body>
+</html>
