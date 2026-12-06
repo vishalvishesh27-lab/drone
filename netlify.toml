@@ -1,0 +1,7 @@
+[build]
+  publish = "."
+
+[[redirects]]
+  from = "/videos/*"
+  to = "/public/videos/:splat"
+  status = 200
